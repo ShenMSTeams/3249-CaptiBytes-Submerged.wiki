@@ -2,11 +2,11 @@
 
 ## Table of Contents
 
-### [Features List]()
+### [Features List](https://github.com/ShenMSTeams/3249-CaptiBytes-Submerged/wiki/Library-(SuperSecretLib5000)-Docs#Current-Features)
 
-### [Using SSL5k]()
+### [Using SSL5k](https://github.com/ShenMSTeams/3249-CaptiBytes-Submerged/wiki/Library-(SuperSecretLib5000)-Docs#Using-SSL5k)
 
-### [Pseudocode]()
+### [Pseudocode](https://github.com/ShenMSTeams/3249-CaptiBytes-Submerged/wiki/Library-(SuperSecretLib5000)-Docs#Pseudocode)
 
 ***
 
