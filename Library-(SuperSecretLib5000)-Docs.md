@@ -4,9 +4,9 @@
 
 ### [Features List](https://github.com/ShenMSTeams/3249-CaptiBytes-Submerged/wiki/Library-(SuperSecretLib5000)-Docs#Current-Features)
 
-### [Using SSL5k](https://github.com/ShenMSTeams/3249-CaptiBytes-Submerged/wiki/Library-(SuperSecretLib5000)-Docs#Using-SSL5k)
+### [Using SSL5k](https://github.com/ShenMSTeams/3249-CaptiBytes-Submerged/wiki/Library-(SuperSecretLib5000)-Docs#How-to-Install-and-Use-SSL5k)
 
-### [Pseudocode](https://github.com/ShenMSTeams/3249-CaptiBytes-Submerged/wiki/Library-(SuperSecretLib5000)-Docs#Pseudocode)
+### [Pseudocode](https://github.com/ShenMSTeams/3249-CaptiBytes-Submerged/wiki/Library-(SuperSecretLib5000)-Docs#The-Pseudocode)
 
 ***
 
@@ -43,7 +43,7 @@
 
 ***
 
-# Using SSL5k:
+# How to Install and Use SSL5k:
 
 ## Installation:
 
@@ -66,7 +66,7 @@ SSL5k has two functions: forward movement, and a tank turn. It works just like a
 
 ***
 
-# Pseudocode:
+# The Pseudocode:
 
 ## `ssl5k.forward()`:
 
