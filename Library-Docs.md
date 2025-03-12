@@ -4,13 +4,14 @@
 
 * ### **Init: Function**
 
-    * Parameters:
+    * Parameters - Kewyord:
         * `drive_l: int` (port)
         * `drive_r: int` (port)
         * `attach_l: int` (port)
         * `attach_r: int` (port)
         * `sensor_l: int` (port)
         * `sensor_r: int` (port)
+        * `use_json: bool` (True/False)
 
 * ### **Forward: Function**
 
